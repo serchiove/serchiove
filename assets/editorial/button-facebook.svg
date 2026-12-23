@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68">
+<rect x="1" y="1" width="278" height="66" rx="8" fill="#faf7ee" stroke="#1635ff" stroke-width="2"/>
+<circle cx="39" cy="34" r="16" fill="#1635ff"/><path d="M42 50V36h5l1-5h-6v-3c0-2 1-3 3-3h3v-5h-5c-5 0-8 3-8 8v3h-4v5h4v14Z" fill="#faf7ee"/>
+<text x="71" y="42" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#161616">Facebook</text>
+<path d="M241 42l15-15m-13 0h13v13" fill="none" stroke="#161616" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

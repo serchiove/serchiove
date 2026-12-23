@@ -87,6 +87,12 @@ I’m Sergio, a Systems Engineering student at UTP in Arequipa, Peru. I build pr
 <a href='https://sergio-veliz-desarrollo.starry-petal-8499.chatgpt.site/'><img src='assets/editorial/button-portfolio.svg' width='30%' alt='Portfolio' /></a>&nbsp;
 </p>
 
+<p align="center">
+<a href='https://www.instagram.com/checho_velizz/'><img src='assets/editorial/button-instagram.svg' width='30%' alt='Instagram' /></a>&nbsp;
+<a href='https://steamcommunity.com/profiles/76561199044780477/'><img src='assets/editorial/button-steam.svg' width='30%' alt='Steam' /></a>&nbsp;
+<a href='https://www.facebook.com/sergio.veliz.77128/'><img src='assets/editorial/button-facebook.svg' width='30%' alt='Facebook' /></a>&nbsp;
+</p>
+
 <sub>AREQUIPA, PERU · SERCHIOVE</sub>
 
 </div>

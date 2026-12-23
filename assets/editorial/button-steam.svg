@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68">
+<rect x="1" y="1" width="278" height="66" rx="8" fill="#faf7ee" stroke="#1635ff" stroke-width="2"/>
+<circle cx="39" cy="34" r="16" fill="#1635ff"/><path d="m25 38 10 5 11-9" stroke="#faf7ee" stroke-width="3.7" stroke-linecap="round" fill="none"/><circle cx="35" cy="42" r="4.7" fill="#1635ff" stroke="#faf7ee" stroke-width="2"/><circle cx="46" cy="30" r="7" fill="#1635ff" stroke="#faf7ee" stroke-width="2.5"/><circle cx="46" cy="30" r="3" fill="#faf7ee"/>
+<text x="71" y="42" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#161616">Steam</text>
+<path d="M241 42l15-15m-13 0h13v13" fill="none" stroke="#161616" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
