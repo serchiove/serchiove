@@ -60,6 +60,16 @@ I’m Sergio, a Systems Engineering student at UTP in Arequipa, Peru. I build pr
 <tr><td width='24%' valign='middle'><strong>Data &amp; Tools</strong></td><td valign='middle' align='left'><img src='assets/editorial/icons/postgresql.svg' width='44' height='44' alt='PostgreSQL' title='PostgreSQL' />&nbsp; <img src='assets/editorial/icons/sqlite.svg' width='44' height='44' alt='SQLite' title='SQLite' />&nbsp; <img src='assets/editorial/icons/mysql.svg' width='44' height='44' alt='MySQL' title='MySQL' />&nbsp; <img src='assets/editorial/icons/docker.svg' width='44' height='44' alt='Docker' title='Docker' />&nbsp; <img src='assets/editorial/icons/git.svg' width='44' height='44' alt='Git' title='Git' />&nbsp; <img src='assets/editorial/icons/linux.svg' width='44' height='44' alt='Linux' title='Linux' />&nbsp; <br/><sub>PostgreSQL · SQLite · MySQL · Docker · Git · Linux</sub></td></tr>
 </table>
 
+<h2><img src="assets/editorial/activity.svg" width="100%" alt="GitHub Activity" /></h2>
+
+<img src="assets/editorial/github-activity.svg" width="100%" alt="Public GitHub statistics: contributions over the last year, repositories, followers, contribution calendar, top languages by code bytes, and selected recent public events." />
+
+<div align="center">
+
+[Contribution history ↗](https://github.com/serchiove?tab=overview) · [Public repositories ↗](https://github.com/serchiove?tab=repositories)
+
+</div>
+
 <h2><img src="assets/editorial/personal.svg" width="100%" alt="Beyond the Editor" /></h2>
 
 <table>
