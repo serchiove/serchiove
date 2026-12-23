@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 86" width="1200" height="86">
+<rect width="1200" height="86" rx="4" fill="#faf7ee"/>
+<path d="M28 66 57 19h17L45 66Z" fill="#1635ff"/>
+<text x="90" y="59" font-family="Georgia,Times New Roman,serif" font-weight="700" font-size="48" fill="#161616">Contact</text>
+<path d="M630 45h540" stroke="#161616" stroke-width="1.5"/>
+</svg>
