@@ -2,7 +2,11 @@
 
 <img src="assets/editorial/hero.svg" width="100%" alt="SERCHIOVE — Sergio Veliz. Software for real-world workflows. Backend, full-stack and software architecture." />
 
-[Portfolio](https://sergio-veliz-desarrollo.starry-petal-8499.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/sergio-veliz-525b2a388/) · [Email](mailto:sermi7626@gmail.com)
+<p align="center">
+<a href='mailto:sermi7626@gmail.com'><img src='assets/editorial/button-email.svg' width='30%' alt='Email' /></a>&nbsp;
+<a href='https://www.linkedin.com/in/sergio-veliz-525b2a388/'><img src='assets/editorial/button-linkedin.svg' width='30%' alt='LinkedIn' /></a>&nbsp;
+<a href='https://sergio-veliz-desarrollo.starry-petal-8499.chatgpt.site/'><img src='assets/editorial/button-portfolio.svg' width='30%' alt='Portfolio' /></a>&nbsp;
+</p>
 
 </div>
 
@@ -49,15 +53,12 @@ I’m Sergio, a Systems Engineering student at UTP in Arequipa, Peru. I build pr
 
 <h2><img src="assets/editorial/stack.svg" width="100%" alt="Tech Stack" /></h2>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,flutter,react,angular,postgres,docker&amp;theme=light" width="560" alt="Java, Spring Boot, Python, Flutter, React, Angular, PostgreSQL, Docker" />
-
-**Java · Spring Boot · Python · Flutter · React · Angular · PostgreSQL · Docker**
-
-<sub>Also working with TypeScript, Dart, Firebase, Supabase, SQLite, Git and Linux.</sub>
-
-</div>
+<table width="100%">
+<tr><td width='24%' valign='middle'><strong>Backend</strong></td><td valign='middle' align='left'><img src='assets/editorial/icons/java.svg' width='44' height='44' alt='Java' title='Java' />&nbsp; <img src='assets/editorial/icons/spring.svg' width='44' height='44' alt='Spring Boot' title='Spring Boot' />&nbsp; <img src='assets/editorial/icons/python.svg' width='44' height='44' alt='Python' title='Python' />&nbsp; <br/><sub>Java · Spring Boot · Python</sub></td></tr>
+<tr><td width='24%' valign='middle'><strong>Frontend</strong></td><td valign='middle' align='left'><img src='assets/editorial/icons/react.svg' width='44' height='44' alt='React' title='React' />&nbsp; <img src='assets/editorial/icons/angular.svg' width='44' height='44' alt='Angular' title='Angular' />&nbsp; <img src='assets/editorial/icons/typescript.svg' width='44' height='44' alt='TypeScript' title='TypeScript' />&nbsp; <img src='assets/editorial/icons/nextjs.svg' width='44' height='44' alt='Next.js' title='Next.js' />&nbsp; <img src='assets/editorial/icons/javascript.svg' width='44' height='44' alt='JavaScript' title='JavaScript' />&nbsp; <br/><sub>React · Angular · TypeScript · Next.js · JavaScript</sub></td></tr>
+<tr><td width='24%' valign='middle'><strong>Mobile &amp; Cloud</strong></td><td valign='middle' align='left'><img src='assets/editorial/icons/flutter.svg' width='44' height='44' alt='Flutter' title='Flutter' />&nbsp; <img src='assets/editorial/icons/dart.svg' width='44' height='44' alt='Dart' title='Dart' />&nbsp; <img src='assets/editorial/icons/firebase.svg' width='44' height='44' alt='Firebase' title='Firebase' />&nbsp; <img src='assets/editorial/icons/supabase.svg' width='44' height='44' alt='Supabase' title='Supabase' />&nbsp; <br/><sub>Flutter · Dart · Firebase · Supabase</sub></td></tr>
+<tr><td width='24%' valign='middle'><strong>Data &amp; Tools</strong></td><td valign='middle' align='left'><img src='assets/editorial/icons/postgresql.svg' width='44' height='44' alt='PostgreSQL' title='PostgreSQL' />&nbsp; <img src='assets/editorial/icons/sqlite.svg' width='44' height='44' alt='SQLite' title='SQLite' />&nbsp; <img src='assets/editorial/icons/mysql.svg' width='44' height='44' alt='MySQL' title='MySQL' />&nbsp; <img src='assets/editorial/icons/docker.svg' width='44' height='44' alt='Docker' title='Docker' />&nbsp; <img src='assets/editorial/icons/git.svg' width='44' height='44' alt='Git' title='Git' />&nbsp; <img src='assets/editorial/icons/linux.svg' width='44' height='44' alt='Linux' title='Linux' />&nbsp; <br/><sub>PostgreSQL · SQLite · MySQL · Docker · Git · Linux</sub></td></tr>
+</table>
 
 <h2><img src="assets/editorial/personal.svg" width="100%" alt="Beyond the Editor" /></h2>
 
@@ -80,7 +81,11 @@ I’m Sergio, a Systems Engineering student at UTP in Arequipa, Peru. I build pr
 
 <div align="center">
 
-[**Email**](mailto:sermi7626@gmail.com) · [**LinkedIn**](https://www.linkedin.com/in/sergio-veliz-525b2a388/) · [**Portfolio**](https://sergio-veliz-desarrollo.starry-petal-8499.chatgpt.site/)
+<p align="center">
+<a href='mailto:sermi7626@gmail.com'><img src='assets/editorial/button-email.svg' width='30%' alt='Email' /></a>&nbsp;
+<a href='https://www.linkedin.com/in/sergio-veliz-525b2a388/'><img src='assets/editorial/button-linkedin.svg' width='30%' alt='LinkedIn' /></a>&nbsp;
+<a href='https://sergio-veliz-desarrollo.starry-petal-8499.chatgpt.site/'><img src='assets/editorial/button-portfolio.svg' width='30%' alt='Portfolio' /></a>&nbsp;
+</p>
 
 <sub>AREQUIPA, PERU · SERCHIOVE</sub>
 
